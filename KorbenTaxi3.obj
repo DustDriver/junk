@@ -1,7 +1,7 @@
 # Blender 5.0.0
 # www.blender.org
 mtllib KorbenTaxi3.mtl
-o Body
+o Taxi
 v -6.960695 0.637616 1.194576
 v 6.449340 0.729775 2.223468
 v 5.113773 0.764226 2.867798
